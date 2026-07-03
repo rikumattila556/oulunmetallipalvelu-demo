@@ -1,0 +1,14 @@
+oulunmetallipalvelu-demo/
+├── index.html
+├── tuotteet.html
+├── romun-osto.html
+├── yrityksille.html
+├── yhteystiedot.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── images/
+    ├── hero.jpg
+    ├── logo.png
+    └── ...
